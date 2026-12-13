@@ -15,6 +15,8 @@ A living knowledge base of daily operational notes, troubleshooting cheat sheets
 | Kubernetes & Helm | [`kubernetes/kubectl-helm-triage.md`](./kubernetes/kubectl-helm-triage.md) | Pod crash triage, events, NetworkPolicy & Helm rollback |
 | Terraform (IaC) | [`terraform/state-and-drift-runbook.md`](./terraform/state-and-drift-runbook.md) | Drift detection (`-refresh-only`), state moves & lock recovery |
 | Ansible | [`ansible/ansible-troubleshooting.md`](./ansible/ansible-troubleshooting.md) | Ad-hoc ping/WinRM checks, `--check --diff` & Vault hygiene |
+| Cloud (AWS) | [`aws/aws-cli-security-checks.md`](./aws/aws-cli-security-checks.md) | IAM MFA checks, open SSH/RDP Security Groups & S3 public access |
+| Cloud (Azure) | [`azure/az-cli-ops-cheatsheet.md`](./azure/az-cli-ops-cheatsheet.md) | Effective NSG rules, Key Vault purge protection & Storage HTTPS |
 | Virtualization | [`virtualization/hyperv-esxi-proxmox-cheatsheet.md`](./virtualization/hyperv-esxi-proxmox-cheatsheet.md) | Hyper-V, VMware ESXi & Proxmox VE cluster/snapshot CLI |
 | Backup & DR | [`veeam/immutable-dr-checklist.md`](./veeam/immutable-dr-checklist.md) | Veeam 3-2-1-1-0 & Linux Hardened Repository immutability checks |
 | Security / SOC | [`security/wazuh-pfsense-notes.md`](./security/wazuh-pfsense-notes.md) | `wazuh-logtest`, agent health, Suricata & firewall checks |
